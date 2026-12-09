@@ -7,8 +7,19 @@
             "location": "San Juan, Cabagan, Isabela",
             "description": "...",
             "sqfm": "127",
+            "coordinates": "17.408632,121.744082",
             "image": "/src/Assets/House.jpg",
             "images": ["/src/Assets/House.jpg", "/src/Assets/House-1.jpg", "/src/Assets/House-2.jpeg"] 
+        },{
+            "id": 2,
+            "title": "Residential Lot ",
+            "price": "₱2,000,000",
+            "location": "BRGY. ALIBAGU, ILAGAN CITY, ISABELA",
+            "description": "...",
+            "sqfm": "436",
+            "coordinates": "17.097918,121.859856",
+            "image": "/src/Assets/housea.jpg",
+            "images": ["/src/Assets/housea.jpg", "/src/Assets/housea-1.jpg", "/src/Assets/housea-2.jpg", "/src/Assets/housea-3.jpg", "/src/Assets/housea-4.jpg", "/src/Assets/housea-5.jpg", "/src/Assets/housea-6.jpg"] 
         }
     ]
 }

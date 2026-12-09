@@ -41,9 +41,12 @@ function Properties() {
     };
 
     const openGoogleMaps = () => {
-        const coordinates = "17.408632,121.744082";
-        window.open(`https://www.google.com/maps?q=${coordinates}`, '_blank');
-    };
+    if (!selectedProperty?.coordinates) return;
+    window.open(
+        `https://www.google.com/maps?q=${selectedProperty.coordinates}`,
+        '_blank'
+    );
+};
 
     const closePropertyModal = () => {
         setSelectedProperty(null);
@@ -58,7 +61,7 @@ function Properties() {
             <div className="properties-container">
                 <div className="properties-header">
                     <h1>Real and Other Properties Acquired (ROPA)</h1>
-                    <p>Acquired Assets (Updated as of May 31, 2025)</p>
+                    <p>Acquired Assets (Updated as of December 09, 2026)</p>
                 </div>
 
                 <div className="properties-grid">
