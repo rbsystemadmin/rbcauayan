@@ -422,3 +422,22 @@
         text-align: center;
     }
 }
+.NU-modal-text-content .NU-news-description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #2d3748;
+    max-width: 800px;
+    margin: 0 auto;
+
+    /* Reset card truncation */
+    display: block;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+    -webkit-box-orient: initial;
+    overflow: visible;
+    text-overflow: clip;
+    max-height: none;
+
+    /* Preserve line breaks */
+    white-space: pre-line;
+}
